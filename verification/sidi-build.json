@@ -1,0 +1,86 @@
+{
+ "schema": "palimbit-build-report-v1",
+ "core": "palimPCS286",
+ "version": "0.1.0",
+ "board": "sidi",
+ "source": "The revision of this repository that carries this file.",
+ "command": "python tools/build_sidi.py build/sidi --seed 3 --set SOUND_BLASTER=1 --set CDROM=1 --set EMS=1 --set DRIVE_SOUND=1 --bitstream --date 261230",
+ "inputs": {
+  "files": 196,
+  "sha256": "2d97be32dfb1a1e67919e8bb9a8b1153bd327bff1b4e38c2d155a6da38f620fb",
+  "list": "verification/sidi-inputs.sha256",
+  "command": "python tools/build_sidi.py --verify-only",
+  "note": "The command prints the same value as inputs_sha256 when the sources are the ones of this revision. The seed and the parameters are in this file."
+ },
+ "build_date": "2026-12-30",
+ "device": "EP4CE22F17C8",
+ "tool": "Quartus Prime Lite 21.1",
+ "seed": 3,
+ "options": {
+  "SOUND_BLASTER": 1,
+  "CDROM": 1,
+  "EMS": 1,
+  "DRIVE_SOUND": 1
+ },
+ "resources": {
+  "logic_elements": {
+   "used": 21563,
+   "available": 22320
+  },
+  "registers": {
+   "used": 6959
+  },
+  "memory_bits": {
+   "used": 393938,
+   "available": 608256
+  },
+  "multipliers_9bit": {
+   "used": 35,
+   "available": 132
+  },
+  "pins": {
+   "used": 71,
+   "available": 154
+  },
+  "plls": {
+   "used": 2,
+   "available": 4
+  }
+ },
+ "timing_worst_slack_ns": {
+  "Slow 1200mV 85C": {
+   "setup": 0.086,
+   "hold": 0.429,
+   "recovery": 10.398,
+   "removal": 1.193,
+   "minimum_pulse_width": 3.473
+  },
+  "Slow 1200mV 0C": {
+   "setup": 0.619,
+   "hold": 0.384,
+   "recovery": 11.188,
+   "removal": 1.099,
+   "minimum_pulse_width": 3.493
+  },
+  "Fast 1200mV 0C": {
+   "setup": 2.448,
+   "hold": 0.149,
+   "recovery": 15.357,
+   "removal": 0.507,
+   "minimum_pulse_width": 3.648
+  }
+ },
+ "spi_do_ns": {
+  "limit": 5.6,
+  "Slow 1200mV 85C": 5.494,
+  "Slow 1200mV 0C": 4.961,
+  "Fast 1200mV 0C": 3.132,
+  "note": "From the SPI_SCK pin to the SPI_DO pin, the clock path to the output register included. The worst setup slack is this path."
+ },
+ "bitstream": {
+  "file": "pcs286.rbf",
+  "bytes": 408373,
+  "sha256": "87c9880aff669d7a95fabdfab1038e29b269c562df9c447adf6cca8b0a7fc621"
+ },
+ "scope": "Fit and static timing of one build. Not a test on a board."
+}

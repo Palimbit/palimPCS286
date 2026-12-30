@@ -1,0 +1,37 @@
+[submodule "vendor/palim286"]
+	path = vendor/palim286
+	url = https://github.com/Palimbit/palim286.git
+[submodule "vendor/palimHeadland"]
+	path = vendor/palimHeadland
+	url = https://github.com/Palimbit/palimHeadland.git
+[submodule "vendor/palimOlivetti"]
+	path = vendor/palimOlivetti
+	url = https://github.com/Palimbit/palimOlivetti.git
+[submodule "vendor/palimPVGA1A"]
+	path = vendor/palimPVGA1A
+	url = https://github.com/Palimbit/palimPVGA1A.git
+[submodule "vendor/palimPCPeripherals"]
+	path = vendor/palimPCPeripherals
+	url = https://github.com/Palimbit/palimPCPeripherals.git
+[submodule "vendor/palimSoundBlasterPro2"]
+	path = vendor/palimSoundBlasterPro2
+	url = https://github.com/Palimbit/palimSoundBlasterPro2.git
+[submodule "vendor/palimEMS"]
+	path = vendor/palimEMS
+	url = https://github.com/Palimbit/palimEMS.git
+[submodule "vendor/palimDriveSound"]
+	path = vendor/palimDriveSound
+	url = https://github.com/Palimbit/palimDriveSound.git
+[submodule "vendor/palim80287"]
+	path = vendor/palim80287
+	url = https://github.com/Palimbit/palim80287.git
+[submodule "vendor/palim8087"]
+	path = vendor/palim8087
+	url = https://github.com/Palimbit/palim8087.git
+[submodule "vendor/palimCDROMATAPI"]
+	path = vendor/palimCDROMATAPI
+	url = https://github.com/Palimbit/palimCDROMATAPI.git
+[submodule "modules/Template_MiSTer"]
+	path = modules/Template_MiSTer
+	url = https://github.com/MiSTer-devel/Template_MiSTer.git
+	shallow = true

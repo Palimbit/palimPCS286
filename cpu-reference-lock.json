@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/Palimbit/palim286",
+  "commit": "d4c92bd66d1291d8adbb58629191ad6efa0a423e",
+  "files_sha256": {
+    "rtl/palim286_pkg.sv": "09c4d970428ed7c47aa6cccf775e12401a814a5cb73eecb2b0c94949d0efcded",
+    "rtl/palim286_drom.sv": "b6f5fbd27a4f16b081db650c3149dc48faea9f6cdb45d37b051625f32885e56a",
+    "rtl/palim286_srom.sv": "7768eaf8796fb0a2cc3582a523538e4dacb5be0a537110852c74484b6e93cdc7",
+    "rtl/palim286_bus.sv": "38474bb4218ff698d91a2d703b3d9dfe6865b87b3af1d20ad0d73be15aabc6ef",
+    "rtl/palim286_decode.sv": "99b26d11e14a09a8dc119240b853585a33f7f9007a5cc07b1945ad4e8800edbf",
+    "rtl/palim286_exec.sv": "70f78f42cf86ad678f7542d91901ed606d77c4c9db65a473ef90685f0f75c84d",
+    "rtl/pcs286_palim286.sv": "d00dab1fb89250f97f1b776a83e82a4afe8191080b5f49826db55c6650e7f118"
+  },
+  "notice_files_sha256": {
+    "LICENSE": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "rtl/palim286_srom.svh": "fcf2ee28d7c7d5d76c976e468dc84dece3c8d6cc338adb7e8d80072867b6da67"
+  },
+  "synthesis_files_sha256": {
+    "rtl/palim286_drom.mif": "d21763acb61207f88ba9488e6d9d8c5d4dba1f7323074f652880840b468d1daf",
+    "rtl/palim286_dromd.mif": "b72e2ccce8e7b4090850eb2cd6f964dc4ff975f12e08f843818572fc65227f0e",
+    "rtl/palim286_srom.mif": "3626da808f03981a293104f5aaa56fc662fc2bd3c85f67319d86c46be7d96cfe",
+    "rtl/palim286_sromd.mif": "e5872d43ad5d5c89b30e51acd62d83b5baeae5e3f6e29db7bb84f1b33fab22cc",
+    "rtl/palim286.sdc": "86bcc8961c1f495628394e23113a633cd4df27238d360d40dd5099767e397559"
+  },
+  "notes": [
+    "files_sha256: the compiled sources, in compile order (package first).",
+    "notice_files_sha256: files copied next to the sources and verified, not compiled on their own: the licence and rtl/palim286_srom.svh, the ROM array that rtl/palim286_exec.sv includes.",
+    "synthesis_files_sha256: read by Quartus only: the ROM initialization files named by ram_init_file and the multicycle constraints of the processor (rtl/palim286.sdc). Simulation takes the ROM contents from the initial blocks of the sources.",
+    "The CPU is written from Intel and AMD documents (clean room); no file of an earlier CPU is used."
+  ]
+}

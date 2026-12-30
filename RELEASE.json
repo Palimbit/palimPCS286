@@ -1,0 +1,180 @@
+{
+ "schema": "palimbit-core-release-v1",
+ "core": "palimPCS286",
+ "version": "0.1.0",
+ "status": "experimental",
+ "repositories": {
+  "release": "https://github.com/Palimbit/palimPCS286"
+ },
+ "boards": [
+  "sidi",
+  "mister"
+ ],
+ "components": [
+  {
+   "name": "palim286",
+   "version": "0.1.0",
+   "path": "vendor/palim286",
+   "release": {
+    "repository": "https://github.com/Palimbit/palim286",
+    "commit": "d4c92bd66d1291d8adbb58629191ad6efa0a423e"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimHeadland",
+   "version": "0.1.0",
+   "path": "vendor/palimHeadland",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimHeadland",
+    "commit": "6112259b21bcd5be20119c4a2cf0308f84610257"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimOlivetti",
+   "version": "0.1.0",
+   "path": "vendor/palimOlivetti",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimOlivetti",
+    "commit": "ac24f9cb61c1b82885801d248a54394563eb249f"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimPVGA1A",
+   "version": "0.1.0",
+   "path": "vendor/palimPVGA1A",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimPVGA1A",
+    "commit": "8f95497fb125aaa74dee7224a3f079d6825b56c6"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimPCPeripherals",
+   "version": "0.1.1",
+   "path": "vendor/palimPCPeripherals",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimPCPeripherals",
+    "commit": "be0977d3428e947f06fb34a584632f101a2fbaed"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimSoundBlasterPro2",
+   "version": "0.1.0",
+   "path": "vendor/palimSoundBlasterPro2",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimSoundBlasterPro2",
+    "commit": "b0b81366432716943c13cdf492c3cec22434a442"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimEMS",
+   "version": "0.1.0",
+   "path": "vendor/palimEMS",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimEMS",
+    "commit": "4c299a706e89db40f6e3a275a9992d652771229a"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palimDriveSound",
+   "version": "0.1.0",
+   "path": "vendor/palimDriveSound",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimDriveSound",
+    "commit": "aec9dc4f02ed7804a20afb3c1e27d2898df11af4"
+   },
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "palim80287",
+   "version": "0.1.0",
+   "path": "vendor/palim80287",
+   "release": {
+    "repository": "https://github.com/Palimbit/palim80287",
+    "commit": "efa96b11304d73148cc65f85ad029f0f728e190e"
+   },
+   "boards": [
+    "mister"
+   ]
+  },
+  {
+   "name": "palim8087",
+   "version": "0.1.0",
+   "path": "vendor/palim8087",
+   "release": {
+    "repository": "https://github.com/Palimbit/palim8087",
+    "commit": "77f7bfb6dd7917fd8ece4e2d34d33ac4489cb193"
+   },
+   "boards": [
+    "mister"
+   ]
+  },
+  {
+   "name": "palimCDROMATAPI",
+   "version": "0.1.0",
+   "path": "vendor/palimCDROMATAPI",
+   "release": {
+    "repository": "https://github.com/Palimbit/palimCDROMATAPI",
+    "commit": "471a82e0dbdc169b1426c6c266785b3057173c5e"
+   },
+   "boards": [
+    "mister"
+   ]
+  }
+ ],
+ "third_party": [
+  {
+   "name": "jtopl",
+   "path": "modules/jtopl",
+   "repository": "https://github.com/jotego/jtopl",
+   "commit": "7ac0c819ad274e208206f2acccbbde80aa06ed1a",
+   "license": "GPL-3.0-or-later",
+   "modified": true,
+   "boards": [
+    "sidi",
+    "mister"
+   ]
+  },
+  {
+   "name": "Template_MiSTer",
+   "path": "modules/Template_MiSTer",
+   "repository": "https://github.com/MiSTer-devel/Template_MiSTer",
+   "commit": "5dda37366d02b04b8448da7b322235c1831af811",
+   "license": "stated in each file",
+   "modified": true,
+   "boards": [
+    "mister"
+   ]
+  }
+ ]
+}

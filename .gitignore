@@ -1,0 +1,10 @@
+build/
+local/
+__pycache__/
+*.pyc
+*.vvp
+*.exe
+*.sof
+*.rbf
+*.rom
+*.bin

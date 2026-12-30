@@ -1,0 +1,93 @@
+{
+  "upstream": "https://github.com/jotego/jtopl",
+  "commit": "7ac0c819ad274e208206f2acccbbde80aa06ed1a",
+  "author": "Jose Tejada Gomez",
+  "core_license": "GPL-3.0-or-later",
+  "core_modified": true,
+  "local_patch": {
+    "name": "COMPACT",
+    "date": "2026-12-22",
+    "license": "GPL-3.0-or-later",
+    "summary": "Parameter COMPACT of jtopl2/jtopl, 0 by default (the original logic). 1: the feedback results of the nine channels in one memory read by channel, and the two tables in one memory with two ports. 2: also every 18- and 15-stage shift register in one memory of four words a slot. Outputs equal to the original, clock by clock, when cenop pulses are 8 or more clk cycles apart.",
+    "originals": "modules/jtopl/upstream holds the unmodified copy of every patched file.",
+    "tables": "jtopl_compact_rom.hex and .mem hold the words of jtopl_logsin.v and jtopl_exprom.v, unchanged, made by a script.",
+    "upstream_proposal": "none"
+  },
+  "license_files": {
+    "modules/jtopl/LICENSE": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+    "modules/jtopl/README.md": "04c2a5b15f04f9c1301068590da1507b72070a54f608a8e969c2a22323d978c3"
+  },
+  "sources": {
+    "hdl/jtopl.v": "9b4e58c0f06b4d6160ab774a075fa656635b0e7e53e2fc7895c9c12f63f97569",
+    "hdl/jtopl2.v": "6a71a7e61c4d5aae2eb733b0adff038f29df349352d5177cf71c1f1bb572da50",
+    "hdl/jtopl_acc.v": "baa6f92f1b767c425f82dba54e1871bc537e159e69a86c9ceb01c05c8bb6d703",
+    "hdl/jtopl_csr.v": "478b319ec670e63d1d24ef49689906974ccead378444b970aec55691570869b1",
+    "hdl/jtopl_div.v": "934f6c653bc38835b43ded25c4c25043bdfcce8e0a591d5e94c1ab0346122fa4",
+    "hdl/jtopl_eg.v": "c467563605ad21760e8f0d4616b07384a273bcbb47a1262b25ef3f54176ef69c",
+    "hdl/jtopl_eg_cnt.v": "929a5e6ef0570ff9af7346f1abb9f75e04be29f8a1c85b4202a47e975ee98d25",
+    "hdl/jtopl_eg_comb.v": "1c2b4d698b2c25b76b13e545623bb31c8a2b7752e821cd121e3958aa585e21da",
+    "hdl/jtopl_eg_ctrl.v": "342502fb6cbcf32831645e548cf3e41b54c7e8b215cbd8713778ebcde484d5a8",
+    "hdl/jtopl_eg_final.v": "558d4595bb321e586489439ca5204c3a0401b2f7b4573819c84948393a43e0ab",
+    "hdl/jtopl_eg_pure.v": "16eaa4a7dd982ba68b4e1fe8774c2fa6c658fda425e3f50154411c2c4df1d887",
+    "hdl/jtopl_eg_step.v": "fb1bf3d6cf8016ddefbf0ec40fc48f120fd71177d140a88ec11b851f555a0fad",
+    "hdl/jtopl_exprom.v": "5b6081366368eb1d5e9076aa7b2894357d912e2ecb5ef6879d21b15309aa8b26",
+    "hdl/jtopl_lfo.v": "47d025a7beb04e684a337005dd8c95e11e9f3d0cf19ea0bd171f5154a3a2d6de",
+    "hdl/jtopl_logsin.v": "3f134e5c456d7a6b8f9f31463921590aca297280f9ad37abc23bf50b070590b1",
+    "hdl/jtopl_mmr.v": "7fbd3290482fab064d6bae636f82224204cc06a443c900974044c96d63c05078",
+    "hdl/jtopl_noise.v": "66cb3d06933b355783cafb5ba570c39756423856388becbf7cd1b8a4384de33f",
+    "hdl/jtopl_op.v": "479bb71b733c99c2f38e451db5277faba1c5b83200d6f9d1bcbd11b95b25e9b8",
+    "hdl/jtopl_pg.v": "47a4901d5e78c06e54d47b17c54fadb7de4bfde2623e9e7e3b3a0efff9f00654",
+    "hdl/jtopl_pg_comb.v": "2c864fe9ea3ce74fee1711a3824fa03b3ef0e3a44a1e852bc4888d2017b1e54a",
+    "hdl/jtopl_pg_inc.v": "a13cf713d4c5ab5949af1a9925f673eec774c8acc8ff060c9e801916a3d802f9",
+    "hdl/jtopl_pg_rhy.v": "d900c2a0d4422da21393429cb8ef220a15fedec589dbd6afbb5e709797f33f71",
+    "hdl/jtopl_pg_sum.v": "873044ec88c8085b97d124c32d755aaf2dd58be813030d0f840a850185633a3f",
+    "hdl/jtopl_pm.v": "3336db5e9434050054d98d5c2f9a441f9a473ca262b898a6fab7422d15fc847a",
+    "hdl/jtopl_reg.v": "796ac4a1a63b9fc6768f4b121eaa689ba8177ae0065028e6f77e751792ebf286",
+    "hdl/jtopl_reg_ch.v": "7c89c72d275e87b8e31314eb9eb8d079fd961b61d472ec330ae94d4193f8af73",
+    "hdl/jtopl_sh.v": "a531c43fcd6fc73fe6bda3b9d998f20e1a419c95ca1ca11e15cbd9f2237dbb33",
+    "hdl/jtopl_sh_rst.v": "81615fbd02b76ddd648fb5d4747407c313112966dfe97fcc1c710ed7955789c6",
+    "hdl/jtopl_single_acc.v": "7ff3c5c31a2c5aee4e3534796fd3be9572aa1ac0d8d76ff429d4c0af637c4084",
+    "hdl/jtopl_slot_cnt.v": "9ea07ccfb01b93dd9e1f88aaec5a7bc3b57f89efb073223e4fa9569229df842f",
+    "hdl/jtopl_timers.v": "aa500b2abbb761b8ba62df972db4abb9c583c685d855bec76c3e7c430ad8f887"
+  },
+  "patched": {
+    "modules/jtopl/hdl/jtopl.v": {
+      "original": "9b4e58c0f06b4d6160ab774a075fa656635b0e7e53e2fc7895c9c12f63f97569",
+      "patched": "4af81fc15f445ebd56ced3aa52058936436a7c2bd7a4120632c99bf2dde90eca"
+    },
+    "modules/jtopl/hdl/jtopl2.v": {
+      "original": "6a71a7e61c4d5aae2eb733b0adff038f29df349352d5177cf71c1f1bb572da50",
+      "patched": "85ad58508e2878fca7dea5ac0c9b743ed6f82632937eea71f7c2d2e43097dafe"
+    },
+    "modules/jtopl/hdl/jtopl_csr.v": {
+      "original": "478b319ec670e63d1d24ef49689906974ccead378444b970aec55691570869b1",
+      "patched": "bacbf83dcee92251f84281caea195b71d532c9c163be4b493c2718b12f119a06"
+    },
+    "modules/jtopl/hdl/jtopl_eg.v": {
+      "original": "c467563605ad21760e8f0d4616b07384a273bcbb47a1262b25ef3f54176ef69c",
+      "patched": "a6dd187f0982e2e624d3f89768fdb23ead3ecedca70f99551c2ed411a9249b8c"
+    },
+    "modules/jtopl/hdl/jtopl_mmr.v": {
+      "original": "7fbd3290482fab064d6bae636f82224204cc06a443c900974044c96d63c05078",
+      "patched": "40574764750305b13f108d7820b4322273debf550cc956569fcb14b54ed4bbfe"
+    },
+    "modules/jtopl/hdl/jtopl_op.v": {
+      "original": "479bb71b733c99c2f38e451db5277faba1c5b83200d6f9d1bcbd11b95b25e9b8",
+      "patched": "98d7492fb758fa39650e45a1abc20b6dac6d6bd8fa13997bd4da8672e6d6fbd9"
+    },
+    "modules/jtopl/hdl/jtopl_pg.v": {
+      "original": "47a4901d5e78c06e54d47b17c54fadb7de4bfde2623e9e7e3b3a0efff9f00654",
+      "patched": "c6a4396bf40602bc426821da08bfa9ac8dc77244afbe5edaf39a61359d3910e6"
+    },
+    "modules/jtopl/hdl/jtopl_reg.v": {
+      "original": "796ac4a1a63b9fc6768f4b121eaa689ba8177ae0065028e6f77e751792ebf286",
+      "patched": "d445dfb903c1954eed0ac82752272863daa4252b9c36bdb419689141a3a103b2"
+    }
+  },
+  "added": {
+    "modules/jtopl/hdl/jtopl_compact.v": "dd9fa9d5dfdb5d73f3f23e3979ad6de7f4cd4bb55de4bf6d952d0e2ab33e8e51",
+    "modules/jtopl/hdl/jtopl_compact_rom.hex": "ffa12c4d6c14a9d9d63509c7ce570da265b9a90b844b5792a5ac6bdba73769bf",
+    "modules/jtopl/hdl/jtopl_compact_rom.mem": "01cd0351ddc4549d8a2a29cf00068d65db33bfb5a4c43edf3751853c1d3f1c69",
+    "modules/jtopl/hdl/jtopl_compact_rom.v": "f056d25c353fb1eda89b4c9cf81ccca8a040676e7f50624f57eba0437b21b8d3"
+  }
+}

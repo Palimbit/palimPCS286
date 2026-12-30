@@ -1,0 +1,91 @@
+{
+  "top": "palim80287",
+  "components": {
+    "palim80287": {
+      "path": "vendor/palim80287",
+      "repository": "https://github.com/Palimbit/palim80287",
+      "commit": "efa96b11304d73148cc65f85ad029f0f728e190e",
+      "licence": "GPL-3.0-or-later, copyright Palimbit (repository LICENSE and NOTICE.md)",
+      "files_sha256": {
+        "rtl/palim80287.sv": "c1e0f87fd537da2b1f32cec5a2f1b620078b4e92c9687b1def4df6740b77449e",
+        "rtl/palim80287_front.sv": "391403b091728273bedf0a1c1d3759210daba5fa014b3d36505cea0402981a4f"
+      },
+      "notice_files_sha256": {
+        "LICENSE": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "NOTICE.md": "88db49a79db0f7a67589952006089bf92903551f5fad5722f99a59ee1707ff33"
+      }
+    },
+    "palim8087": {
+      "path": "vendor/palim8087",
+      "repository": "https://github.com/Palimbit/palim8087",
+      "commit": "77f7bfb6dd7917fd8ece4e2d34d33ac4489cb193",
+      "licence": "GPL-3.0-or-later, copyright Palimbit (repository LICENSE and NOTICE.md)",
+      "files_sha256": {
+        "rtl/palim8087_numeric_memory_slice.sv": "c7ca7d5157c73385aeb2769afd2dee63bbd6ce74bc6745efac3774379183e474",
+        "rtl/palim8087_operand_memory_transfer.sv": "c3ab35dee7b7996234647666051addb0bf85b5d21f1b6d8d177b6142892ef5d4",
+        "rtl/palim8087_memory_arbiter.sv": "9ef8442e5d2f78fa9c96883860fefde1b9e2e1b397e5ca8145f8e03202134b7b",
+        "rtl/palim8087_context_memory_transfer.sv": "84a5093e7315f1d7cb0e1c6115d7e2234f73eb85beb33f121560920d6e4b17ad",
+        "rtl/palim8087_memory_word_port.sv": "15e3da40a025a12c7fa7f6296dc05f172184e5bf65f4d7e77d5a12645ae4d071",
+        "rtl/palim8087_context_header_check.sv": "9fa9a05525f189c51c221ab7090f8b973615d7d6a7ad01f13aea0cc63c067024",
+        "rtl/palim8087_numeric_slice.sv": "f0ab161455663b62c7e8f18a04f2dfffe4a92112cfe7f5c9666d286b253da28e",
+        "rtl/palim8087_fpatan_pc64_general.sv": "3f96825ea0dad3d0e9289a34ac2841e9490acf5267f88e1628ef0e04eb35b56b",
+        "rtl/palim8087_load_convert.sv": "d8d393adb40c76f1cb3ab4ffb4d390aeaca4dad9662c923e8e4b1e0f6b76e3a7",
+        "rtl/palim8087_context_slice.sv": "5bc1a421932b9c0b9b9bba0ebc18c23b61a6efbbaafd25591c85329dfe9834a2",
+        "rtl/palim8087_context_transfer.sv": "ed592edceb638a12f2e55928a352d2f9de2305b4e3242c79a25255cdedd49658",
+        "rtl/palim8087_environment_codec.sv": "e397d9ee423445e4ca841fda9d0736bd03fdc0177293613fe678bc39d713663f",
+        "rtl/palim8087_context_decode.sv": "8cbe61ab4c91b2a41de56a12028869a1acbc8ffcc7a2f84faa5ccf6c3c7d6cd8",
+        "rtl/palim8087_pointer_state.sv": "d41161fa1b373fe410c027e4da90df73581ad052e7814e5163330867b5b42fe6",
+        "rtl/palim8087_remainder.sv": "92f75e645da42ec079b9bf2f542c4c901a89685fcc8d0b200c0a253c518dbf86",
+        "rtl/palim8087_scale_round.sv": "5c6987311c309cb1d84c2b7848572fa3b82586aa7f506af79523698741a9abfc",
+        "rtl/palim8087_store_convert.sv": "92aad273effe19bdfcf769d6a28e0f0ae6ad6de8a066c4e7a94bb3c2a1e844d4",
+        "rtl/palim8087_store_decode.sv": "ae6e002982082c5982280fe195a3b5b47df0376e596819c0d80a2ab0be0987c9",
+        "rtl/palim8087_sqrt.sv": "f67f3565bba5271a93a645ea35bf2d51a0d92051a759d45e714d1512fc5d74c7",
+        "rtl/palim8087_transfer_decode.sv": "960306972dfeae11d64c181de7564fd2c6d80542bddc21c4e7e90b3cb34649f5",
+        "rtl/palim8087_compare.sv": "527ce4dec473804afdcebd94d1beca656065648da07c56645ed39cd9367f03d8",
+        "rtl/palim8087_compare_decode.sv": "f322778b24882122de701c03e42e941b21c1daa7eb7e180d1944fa0d543d6483",
+        "rtl/palim8087_memory_decode.sv": "8bda84749afc7529be51d26afb5e480444d0f1be6d4011a8e31da3f3a40d49e0",
+        "rtl/palim8087_extract.sv": "083baecf6aa7ffdcfeada32542ac00f14620563351bab2f93ea61c0755fc4e20",
+        "rtl/palim8087_arithmetic.sv": "018bb69b22b28069afbeb8b5c9239b3a40b4d836bc76d65db13baa8bde85f599",
+        "rtl/palim8087_round.sv": "1c64c6ce742090e6dd426c633d9932c77a034eea947f5c3b7c143b19f3d164f1",
+        "rtl/palim8087_round_port.sv": "1c79f5deb6b57df171690d35ab8475c5b33663cb9c1ecfc192659c21bd9b4385",
+        "rtl/palim8087_arithmetic_decode.sv": "928bad80a6b0bd350e5ce80c8da1dc3ff7a781d3b09cf06b2fae4e02980249cc",
+        "rtl/palim8087_arithmetic_special.sv": "b7b10af335130fa845b0e9c1a5e5a1ea87c1fa1be5290411608db832da430d6a",
+        "rtl/palim8087_load_decode.sv": "806dce802e6dc6c1a4d8ee28d0ef2ca89db874842fde4b79647a0c4d662018e3",
+        "rtl/palim8087_serial_control_slice.sv": "ddff4f7f41c93717768af5c6ce2a5db96dc86bfde8ec1b5f0711b3da737045ee",
+        "rtl/palim8087_control_state.sv": "14183ab578f3242e0851e5b7ce2f72bb763a4b4b1a072b6ea091fbfba4ccabb8",
+        "rtl/palim8087_control_decode.sv": "276e59379cc43d34482a562726416e7d5ea5701cdb543bc76f75539432385a7d",
+        "rtl/palim8087_serial_register_file.sv": "6261794974f00fb553e75774b1bad4347e70dc82fa53cbefcab9f6f2c79ca26f",
+        "rtl/palim8087_logarithm.sv": "edb1da071e48e2d86f1f33c3f6633bca34b382b61ba8997ee6d9aa6922dff61c",
+        "rtl/experimental/palim8087_fbstp_fractional.sv": "3a1b126ca95c9fbbd1f03daa93086937c60aa44f7d80517eb57c2f848f7887f6"
+      },
+      "notice_files_sha256": {
+        "LICENSE": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "NOTICE.md": "7cabbdc8af52a150a93bcc4d5664c1e2c94f1cb7e3000ee099853fb24433785f"
+      }
+    }
+  },
+  "parameters": {
+    "EXPERIMENTAL_F2XM1": 1,
+    "EXPERIMENTAL_FPTAN": 1,
+    "EXPERIMENTAL_LOGARITHM": 1,
+    "EXPERIMENTAL_FPATAN_TINY": 1,
+    "EXPERIMENTAL_FPATAN_PC64_GENERAL": 1,
+    "EXPERIMENTAL_FPATAN_PC64_VECTORING": 1,
+    "EXPERIMENTAL_FPATAN_NO_ROTATION": 1,
+    "EXPERIMENTAL_FPATAN_ZERO_Y": 1,
+    "EXPERIMENTAL_FPATAN_SIGNED": 1,
+    "EXPERIMENTAL_FPATAN_RAW_SPECIAL": 1,
+    "EXPERIMENTAL_FPATAN_SUB33": 1,
+    "EXPERIMENTAL_FPATAN_PC64_GAP33": 1,
+    "EXPERIMENTAL_FBSTP_FRACTIONAL": 1,
+    "EXPERIMENTAL_ROUND_C1": 1,
+    "BUSY_TAIL": 5
+  },
+  "notes": [
+    "files_sha256: the compiled sources, the 80287 front end of palim80287 and then the palim8087 numeric memory slice below it, in the order of CORE in tools/check_lint.py of palim80287.",
+    "The palim8087 commit is the one that palim80287 pins as its own submodule vendor/palim8087; tools/check_npx.py checks it.",
+    "parameters: the numeric profile of the PCS 86 core (docs/mister-integration-20261218.md of the component), the profile with which the component measured palim80287 alone (docs/palim80287-design-20261218.md). Parameters not listed keep their defaults.",
+    "Compiled only with the MiSTer build option npx (PCS286_NPX); docs/npx-80287.md.",
+    "The component runs every clock of the board clock (step_enable 1) and needs at least four board clocks per processor clock to meet the CPU data channel window (CE_RATIO 4 here)."
+  ]
+}

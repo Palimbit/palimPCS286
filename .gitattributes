@@ -1,0 +1,5 @@
+# Preserve exact source bytes: config/build-inputs.json and the records hash them.
+# Without this, core.autocrlf would change the working files on Windows.
+* -text
+# Submodules follow their own attributes; tools/prepare.py checks their files
+# against the bytes git stores (docs/curated-build.md).

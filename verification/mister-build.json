@@ -1,0 +1,117 @@
+{
+ "schema": "palimbit-build-report-v1",
+ "core": "palimPCS286",
+ "version": "0.1.0",
+ "board": "mister",
+ "source": "The revision of this repository that carries this file.",
+ "inputs": {
+  "files": 321,
+  "sha256": "351c00f1c4a7feba843d719a030be6a68d7f9793e16dd5f08b5cac9e5ec87a18",
+  "list": "verification/mister-inputs.sha256",
+  "command": "python tools/prepare.py mister --verify-only",
+  "note": "The command prints the same value as inputs_sha256 when the sources are the ones of this build. The seed and the options are in this file. The menu carries the date of the build, so a new build is not the same byte for byte."
+ },
+ "build_date": "2026-12-30",
+ "device": "5CSEBA6U23I7",
+ "tool": "Quartus Prime Lite 21.1",
+ "seed": 6,
+ "options": {
+  "sound_card": true,
+  "compact_cpu": false,
+  "trace": false,
+  "npx": true,
+  "cdrom": true
+ },
+ "resources": {
+  "alms": {
+   "used": 35850,
+   "available": 41910
+  },
+  "registers": {
+   "used": 37062
+  },
+  "memory_blocks_m10k": {
+   "used": 386,
+   "available": 553
+  },
+  "dsp_blocks": {
+   "used": 73,
+   "available": 112
+  },
+  "pins": {
+   "used": 145,
+   "available": 314
+  },
+  "plls": {
+   "used": 5,
+   "available": 6
+  }
+ },
+ "hdmi_pll_output_counter": "PLLOUTPUTCOUNTER_X0_Y5_N1",
+ "timing_worst_slack_ns": {
+  "Slow 1100mV 100C": {
+   "setup": 0.261,
+   "hold": 0.257,
+   "recovery": 3.998,
+   "removal": 0.707,
+   "minimum_pulse_width": 0.551
+  },
+  "Slow 1100mV -40C": {
+   "setup": 0.165,
+   "hold": 0.195,
+   "recovery": 4.139,
+   "removal": 0.657,
+   "minimum_pulse_width": 0.551
+  },
+  "Fast 1100mV 100C": {
+   "setup": 3.052,
+   "hold": 0.137,
+   "recovery": 5.132,
+   "removal": 0.309,
+   "minimum_pulse_width": 0.551
+  },
+  "Fast 1100mV -40C": {
+   "setup": 3.461,
+   "hold": 0.12,
+   "recovery": 5.385,
+   "removal": 0.265,
+   "minimum_pulse_width": 0.551
+  }
+ },
+ "timing_worst_slack_ns_without_the_hdmi_clock": {
+  "Slow 1100mV 100C": {
+   "setup": 0.261,
+   "hold": 0.257,
+   "recovery": 7.31,
+   "removal": 0.707,
+   "minimum_pulse_width": 0.551
+  },
+  "Slow 1100mV -40C": {
+   "setup": 0.681,
+   "hold": 0.195,
+   "recovery": 7.452,
+   "removal": 0.657,
+   "minimum_pulse_width": 0.551
+  },
+  "Fast 1100mV 100C": {
+   "setup": 3.317,
+   "hold": 0.137,
+   "recovery": 8.421,
+   "removal": 0.309,
+   "minimum_pulse_width": 0.551
+  },
+  "Fast 1100mV -40C": {
+   "setup": 3.461,
+   "hold": 0.121,
+   "recovery": 8.711,
+   "removal": 0.265,
+   "minimum_pulse_width": 0.551
+  }
+ },
+ "bitstream": {
+  "file": "PCS286.rbf",
+  "bytes": 4203812,
+  "sha256": "25c83e5b677aeecb7a79988b787d35dc46bb3f8cf64a6fc449b26abf180bf0c9"
+ },
+ "scope": "Fit and static timing of one build. Not a test on a board."
+}
