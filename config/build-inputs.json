@@ -2,7 +2,7 @@
  "schema": "palimPCS286-portable-compiler-inputs-v1",
  "reference": {
   "build": "0.1.0",
-  "bitstream_sha256": "10702a1f37a2424d1f7f3218981a12eb75ccea2a1211cd14763d431eab0b0d15",
+  "bitstream_sha256": "25c83e5b677aeecb7a79988b787d35dc46bb3f8cf64a6fc449b26abf180bf0c9",
   "note": "The MiSTer bitstream of version 0.1.0. verification/mister-build.json has its figures."
  },
  "components": {

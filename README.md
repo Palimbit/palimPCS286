@@ -49,9 +49,10 @@ simulated.
 - The CuteMouse driver found the PS/2 mouse, and the pointer and both buttons
   answered. A program sent the movement in place of a real mouse.
 
-Nobody has listened to the sound of this bitstream yet. With a build of
-29 December, the test tones of the Sound Blaster and of the CD were heard, and
-the picture on a monitor was good.
+The author has listened to this bitstream on a board: the speaker, the sounds of
+the drives, a tone through the digitized voice of the Sound Blaster, an AdLib
+note and the audio track of a test CD. All of them sounded right, and the
+picture on the monitor was good.
 
 Other things were seen only with earlier builds. Olivetti MS-DOS 3.30 started
 from floppy disk. Commander Keen 4 and Prince of Persia ran up to the start of
